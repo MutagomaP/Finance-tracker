@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Personal Finance Tracker",
+    "slug": "personal-finance-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#2563EB"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.abcd.financetracker"
+    },
+    "android": {
+      "package": "com.abcd.financetracker"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#2563EB"
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}

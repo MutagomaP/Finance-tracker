@@ -1,0 +1,47 @@
+[
+  {
+    "id": "1",
+    "title": "Lunch",
+    "amount": 3000,
+    "description": "School lunch",
+    "category": "Food",
+    "date": "2026-05-29",
+    "userId": "1"
+  },
+  {
+    "id": "2",
+    "title": "Bus fare",
+    "amount": 1500,
+    "description": "Daily commute",
+    "category": "Transportation",
+    "date": "2026-05-28",
+    "userId": "1"
+  },
+  {
+    "id": "3",
+    "title": "Netflix",
+    "amount": 12000,
+    "description": "Monthly subscription",
+    "category": "Entertainment",
+    "date": "2026-05-20",
+    "userId": "1"
+  },
+  {
+    "id": "4",
+    "title": "Textbooks",
+    "amount": 45000,
+    "description": "Semester books",
+    "category": "Education",
+    "date": "2026-05-15",
+    "userId": "1"
+  },
+  {
+    "id": "5",
+    "title": "Groceries",
+    "amount": 25000,
+    "description": "Weekly shopping",
+    "category": "Food",
+    "date": "2026-05-10",
+    "userId": "2"
+  }
+]
